@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NASA APOD</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main id="app">
+    <section id="container-1" aria-live="polite">
+      <div id="current-image-container">
+        <p>Loading today's picture...</p>
+      </div>
+    </section>
+
+    <aside id="container-2">
+      <h4>Search for a picture of the day</h4>
+
+      <form id="search-form">
+        <input
+          type="date"
+          id="search-input"
+          name="date"
+          required
+          aria-label="Select a date"
+        >
+        <button type="submit">Search</button>
+      </form>
+
+      <h5>Previous searches</h5>
+      <ul id="search-history"></ul>
+    </aside>
+  </main>
+</body>
+</html>
